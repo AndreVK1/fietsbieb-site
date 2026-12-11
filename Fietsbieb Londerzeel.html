@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fietsbieb Londerzeel</title>
+<style>
+:root {
+  --green: #23734b;
+  --dark: #173c2c;
+  --yellow: #f5ce54;
+  --cream: #fffaf0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #263b30;
+  background: white;
+  line-height: 1.6;
+}
+header {
+  background: var(--green);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo { font-size: 24px; font-weight: bold; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+nav a:hover { color: var(--yellow); }
+.hero {
+  background: linear-gradient(90deg,rgba(15,55,35,.85),rgba(15,55,35,.25)),
+  url("https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?w=1600")
+  center/cover;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  padding: 60px 9%;
+  color: white;
+}
+.hero-content { max-width: 620px; }
+.hero h1 { font-size: clamp(38px,6vw,60px); line-height: 1.1; }
+.hero p { font-size: 20px; }
+.btn {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--dark);
+  padding: 13px 23px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 12px;
+}
+section { padding: 65px 8%; }
+h2 {
+  color: var(--green);
+  font-size: 32px;
+  margin-top: 0;
+}
+.intro { text-align: center; background: var(--cream); }
+.intro p { max-width: 780px; margin: auto; font-size: 18px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: #f5f8f4;
+  box-shadow: 0 4px 15px #00000012;
+  padding-bottom: 20px;
+}
+.card img { width: 100%; height: 190px; object-fit: cover; }
+.card h3,.card p { margin: 12px 18px; }
+.info {
+  background: var(--cream);
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 25px;
+}
+.info-box {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+}
+.info-box strong { color: var(--green); }
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 35px 8%;
+  text-align: center;
+}
+footer a { color: var(--yellow); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🚲 Fietsbieb Londerzeel</div>
+  <nav>
+    <a href="#over">Over ons</a>
+    <a href="#aanbod">Ons aanbod</a>
+    <a href="#openingsuren">Openingsuren</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Een fiets voor elk kind!</h1>
+    <p>
+      Groeien kinderen uit hun fiets? Bij Fietsbieb Londerzeel
+      vind je een betaalbare en duurzame oplossing.
+    </p>
+    <a class="btn" href="#aanbod">Ontdek onze fietsen</a>
+  </div>
+</div>
+
+<section class="intro" id="over">
+  <h2>Welkom bij Fietsbieb Londerzeel!</h2>
+  <p>
+    Fietsbieb Londerzeel geeft kinderen de kans om op een
+    betaalbare manier te genieten van fietsen.
+    Kinderen groeien snel en een fiets wordt soms al na
+    korte tijd te klein. Daarom kan je bij ons een tweedehands
+    kinderfiets ontlenen.
+    <br><br>
+    Onze vrijwilligers zorgen ervoor dat de fietsen goed
+    onderhouden zijn en klaarstaan voor een nieuw avontuur.
+    Zo geven we fietsen een tweede leven en dragen we samen
+    bij aan een duurzame samenleving.
+  </p>
+</section>
+
+<section id="aanbod">
+  <h2>Ontdek ons aanbod</h2>
+  <p>
+    Voor kinderen tot en met 12 jaar. Er zijn verschillende
+    maten en modellen beschikbaar. Het actuele aanbod hangt
+    af van de beschikbare 
+
+<a href="https://fietsbieb.be/aanbod/vlaams-brabant/londerzeel">
+    voorraad
+  </a>.
+
+
+
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://fietsbieb.be/images/fietsen/londerzeel/F27407.jpg#joomlaImage://local-images/fietsen/londerzeel/F27407.jpg" alt="Kinderfiets">
+      <h3>Loopfietsen en kleine fietsen</h3>
+      <p>Voor de allerkleinsten die hun eerste fietsavonturen beleven.</p>
+    </div>
+    <div class="card">
+      <img src="https://fietsbieb.be/images/fietsen/londerzeel/F27427.jpg#joomlaImage://local-images/fietsen/londerzeel/F27427.jpg" alt="Kinderfiets">
+      <h3>Kinderfietsen</h3>
+      <p>Verschillende formaten voor kinderen die volop leren fietsen.</p>
+    </div>
+    <div class="card">
+      <img src="https://fietsbieb.be/images/fietsen/londerzeel/F18861.jpg#joomlaImage://local-images/fietsen/londerzeel/F18861.jpg" alt="Fiets">
+      <h3>Grotere kinderfietsen</h3>
+      <p>Voor kinderen die alweer een maatje groter nodig hebben.</p>
+    </div>
+  </div>
+</section>
+
+<section class="info" id="openingsuren">
+  <h2>Openingsdagen en uren</h2>
+  <div class="info-grid">
+    <div class="info-box">
+      <h3>🕘 Wanneer zijn we open?</h3>
+      <p><strong>Elke eerste zaterdag van de maand</strong></p>
+      <p>09.30 uur – 11.45 uur</p>
+      <p><a class="btn" href="https://www.supersaas.be/schedule/fietsbieblonderzeel/fietsbieblonderzeel">
+    Enkel op afspraak.
+  </a></p>
+
+    </div>
+    <div class="info-box">
+      <h3>📍 Waar vind je ons?</h3>
+      <p><strong>Fietsbieb Londerzeel</strong></p>
+      <p><a class="btn" href="https://www.google.com/search?q=burcht+7+londerzeel&sca_esv=f9fd9b441763e53d&sxsrf=AKL5yDj8wfpCIwuR51zzi7oSixnt4-9qJw%3A1796918561801&ei=Ic0aa4yzMKDz7M8P0s7soAk&biw=1536&bih=695&uact=5&oq=burcht+7+londerzeel&gs_lp=Egxnd3Mtd2l6LXNlcnAiE2J1cmNodCA3IGxvbmRlcnplZWwyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsANIwApQAFgAcAF4AZABAJgBAKABAKoBALgBA8gBAJgCAaACC5gDAIgGAZAGBJIHATGgBwCyBwC4BwDCBwMyLTHIBwaACAE&sclient=gws-wiz-serp#smwie=1">
+    Burcht 7
+  </a>
+
+
+
+
+
+
+<br>
+      1840 Londerzeel</p>
+      <p>Tussen dagopvang Ferm en lokalen meisjeschiro.</p>
+    </div>
+    <div class="info-box">
+      <h3>💶 Wat kost het?</h3>
+      <p>Jaarabonnement: €30</p>
+      <p>Met verhoogde tegemoetkoming: €10</p>
+      <p>Waarborg: €20</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Hoe werkt het?</h2>
+  <div class="cards">
+    <div class="info-box">
+      <h3>1. Word lid</h3>
+      <p>Schrijf je in bij onze Fietsbieb.</p>
+    </div>
+    <div class="info-box">
+      <h3>2. Kies een fiets</h3>
+      <p>Kom samen met je kind een passende fiets uitkiezen.</p>
+    </div>
+    <div class="info-box">
+      <h3>3. Geniet van het fietsen</h3>
+      <p>Gebruik de fiets en ruil hem wanneer je kind een grotere maat nodig heeft.</p>
+    </div>
+  </div>
+</section>
+
+<section class="intro" id="contact">
+  <h2>Samen maken we fietsen toegankelijk!</h2>
+  <p>
+    Heb je nog een kinderfiets in goede staat?
+    Of wil je graag vrijwilliger worden?
+    Ook jouw hulp is welkom!
+  </p>
+  <a class="btn" href="https://fietsbieb.be/aanbod/vlaams-brabant/londerzeel/info">
+    Meer informatie
+  </a>
+  <a class="btn" href="https://www.fietsbieb.be/index.php?option=com_rsform&view=rsform&formId=35&Itemid=1150&lang=nl">
+    Mail ons via dit formulier ...
+  </a>
+  <a class="btn" href="https://www.facebook.com/FietsbiebLonderzeel">
+    Je vindt ons ook op Facebook.
+  </a>
+
+</section>
+
+<footer>
+  <h3>🚲 Fietsbieb Londerzeel</h3>
+  <p>Burcht 7 – 1840 Londerzeel</p>
+  <p>Elke eerste zaterdag van de maand | 09.30 – 11.45 uur</p>
+  <p><a href="https://fietsbieb.be/aanbod/vlaams-brabant/londerzeel/info">
+    Officiële website Fietsbieb
+  </a></p>
+  <p>© Fietsbieb Londerzeel</p>
+</footer>
+
+</body>
+</html>
